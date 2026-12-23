@@ -1,6 +1,3 @@
-# redstone-linux
-Redstone linux - lightweight console linux distributive that is maintained by 11-year old boy(yeah its me)
-
 # 🔴 Redstone Linux
 
 ![Version](https://img.shields.io/badge/version-1.0.0-green?style=for-the-badge)
