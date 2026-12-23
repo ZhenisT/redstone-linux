@@ -1,0 +1,9 @@
+#!/bin/bash
+echo -e "\e[1;31m===========Redstone Linux=========\e[0m"
+echo -e ""
+echo -e "\e[1;33mVersion 1.0\e[0m"
+echo -e ""
+echo -e "\e[1;95mDevelopers:\e[0m"
+echo -e "\e[1;36mRuslan Aldan(yeah, only me XD)\e[0m"
+echo -e ""
+echo -e "\e[1;32mVisit our site: https://github.com/ZhenisT/ \e[0m"

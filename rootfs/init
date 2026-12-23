@@ -1,0 +1,28 @@
+#!/bin/bash
+/bin/busybox mount -t proc none /proc
+/bin/busybox mount -t sysfs none /sys
+/bin/busybox mount -t devtmpfs none /dev
+
+export PATH=/bin:/sbin:/usr/bin:/usr/sbin
+export HOME=/root
+mkdir -p /root /freakingos
+export PS1="\[\e[1;31m\]redstone\[\e[0m\]@\[\e[1;33m\]linux\[\e[0m\]:\[\e[1;36m\]\w\[\e[0m\]# "
+
+sysinfo() {
+echo -e "\e[1;31m=== REDSTONE LINUX SYSTEM INFO ===\e[0m"
+echo "Kernel : $(uname -r)"
+echo "CPU    : $(grep -m1 'model name' /proc/cpuinfo | cut -d: -f2 | xargs)"
+echo "RAM    : $(grep -m1 'MemTotal' /proc/meminfo | awk '{print int($2/1024) " MB"}')"
+}
+export -f sysinfo
+
+clear
+echo -e "\e[1;31m=============================================\e[0m"
+echo -e "\e[1;33m          REDSTONE LINUX ver. 1.0            \e[0m"
+echo -e "\e[1;31m=============================================\e[0m"
+sysinfo
+echo ""
+echo "System ready! Type 'sysinfo' for hardware info or 'poweroff -f' to shut down."
+echo "Custom tools: calc, madeby"
+echo ""
+exec /bin/busybox setsid /bin/busybox cttyhack /bin/bash -i

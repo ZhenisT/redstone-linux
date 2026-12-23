@@ -1,0 +1,10 @@
+#!/bin/bash
+clear
+echo -e "\e[1;31mREDSTONE CALC\e[0m"
+
+if [ -z "$*" ]; then
+    echo "Example of use: calc \e[1;96m2+2\e[0m"
+    exit 1
+fi
+
+echo $(( $* ))
